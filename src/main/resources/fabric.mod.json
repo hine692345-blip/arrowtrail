@@ -1,0 +1,19 @@
+{
+	"schemaVersion": 1,
+	"id": "arrowtrail",
+	"version": "${version}",
+	"name": "Arrow Trail",
+	"description": "Affiche la trajectoire de la flèche quand tu bandes un arc. Mod 100% client.",
+	"authors": ["AK"],
+	"license": "MIT",
+	"environment": "client",
+	"entrypoints": {
+		"client": ["fr.ak.arrowtrail.ArrowTrailClient"]
+	},
+	"depends": {
+		"fabricloader": ">=0.19.0",
+		"minecraft": "~26.2",
+		"java": ">=25",
+		"fabric-api": "*"
+	}
+}
